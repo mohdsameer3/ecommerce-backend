@@ -270,7 +270,7 @@ The backend is deployed using Render, with PostgreSQL hosted on Neon.
 ### Live API
 
 ```text
-https://YOUR-SERVICE.onrender.com
+https://ecommerce-backend-ixw9.onrender.com/health
 ```
 
 ## Future Improvements
