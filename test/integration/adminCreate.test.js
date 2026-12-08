@@ -8,13 +8,13 @@ let userCookie;
 let adminCookie;
 
 
-const ADMIN_EMAIL="adminX@gmail.com";
+const ADMIN_EMAIL="example@gmail.com";
 
-const ADMIN_PASSWORD="adminX1234"
+const ADMIN_PASSWORD="example1234"
 
-const USER_EMAIL="testerX@gmail.com"
+const USER_EMAIL="exampleUser@gmail.com"
 
-const USER_PASSWORD="testerX1234"
+const USER_PASSWORD="exampleUser1234"
 
 afterAll(async () => {
     await pool.end();

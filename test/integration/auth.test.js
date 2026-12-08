@@ -16,8 +16,8 @@ describe("Authentication", () => {
         const response = await request(app)
             .post('/api/v1/auth/login')
             .send({
-                "email": "testerX@gmail.com",
-                "password": "testerX1234"
+                "email": "exampleUser@gmail.com",
+                "password": "exampleUser"
             });
 
         expect(response.statusCode).toBe(200);

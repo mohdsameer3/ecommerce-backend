@@ -11,12 +11,12 @@ import request from "supertest";
 import pool from "../../src/config/pool.config.js";
 
 
-const ADMIN_EMAIL = "adminx@gmail.com";
-const ADMIN_PASSWORD = "adminX1234";
+const ADMIN_EMAIL = "exampleadmin@gmail.com";
+const ADMIN_PASSWORD = "exampleamdin";
 
 
-const USER_EMAIL = "testerx@gmail.com";
-const USER_PASSWORD = "testerX1234";
+const USER_EMAIL = "exampleUser@gmail.com";
+const USER_PASSWORD = "exampleUser";
 
 let userCookie;
 let adminCookie;

@@ -10,9 +10,9 @@ afterAll(async () => {
 let userCookie;
 
 
-const USER_EMAIL="testerx@gmail.com"
+const USER_EMAIL="exampleUser@gmail.com"
 
-const USER_PASSWORD= "testerX1234";
+const USER_PASSWORD= "exampleUser";
 
 let product_id;
 let variant_id;

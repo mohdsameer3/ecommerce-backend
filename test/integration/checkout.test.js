@@ -10,8 +10,8 @@ import {
 import request from "supertest";
 import pool from "../../src/config/pool.config.js";
 
-const USER_EMAIL = "testerx@gmail.com";
-const USER_PASSWORD = "testerX1234";
+const USER_EMAIL = "exampleUser@gmail.com";
+const USER_PASSWORD = "exampleUser";
 
 const PAYMENT_TYPE = "ONLINE";
 
